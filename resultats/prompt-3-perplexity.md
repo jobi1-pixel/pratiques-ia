@@ -4,7 +4,7 @@
 - Date : 16/12/2026
 - Source : transcription en Markdown du PDF `Resultats-de-l-analyse-jeux-ADEME-et-Ecolab.pdf` (7 pages). Le PDF d'origine n'est pas dans ce dépôt. Les graphiques g1 à g5 (PNG) ne sont pas inclus.
 - Fichiers associés : `tableau_joint_99_departements.csv` et `carte_datawrapper.csv` (même dossier).
-- Statut : résultat brut de l'IA. Contrôles à faire dans Excel avant usage dans le dossier.
+- Statut : résultat brut de l'IA. Contrôlé par ChatGPT (voir `prompt-4-chatgpt.md`) : les calculs sont reproduits, mais les verdicts de H1 et H2 sont à nuancer et deux affirmations sont fausses (voir la dernière section).
 
 ---
 
@@ -208,13 +208,16 @@ Calculs sur lesquels l'IA est moins sûre :
 
 ---
 
-## Points à vérifier avant usage (relevés après relecture)
+## Points à vérifier avant usage (relevés après relecture, mis à jour après l'audit de ChatGPT)
 
-Tous les chiffres ci-dessus ont été recalculés à partir de `tableau_joint_99_departements.csv` : moyennes de groupes, corrélations, régression, classements et écart-types sont identiques. Les valeurs qui reposent sur les fichiers sources (tonnages et populations nationaux, composition 2019) n'ont pas pu être recalculées.
+Tous les chiffres ci-dessus ont été recalculés à partir de `tableau_joint_99_departements.csv` et, indépendamment, par ChatGPT à partir du fichier Excel brut (`prompt-4-chatgpt.md`) : moyennes de groupes, corrélations, régression, classements et écart-types sont identiques. Les valeurs qui reposent sur les fichiers sources (tonnages et populations nationaux, composition 2019) ont été reproduites par ChatGPT.
 
-1. La moyenne simple des évolutions 2009-2023 des 99 départements est de −3,6 %, alors que le −6,2 % national est pondéré par la population. Ne pas comparer les deux dans la même phrase.
-2. Le groupe de plus de 50 % (5 départements) a une évolution moyenne de −5,0 % mais une médiane de −1,3 %. Le Doubs (−22 %) tire la moyenne.
+1. La moyenne simple des évolutions 2009-2023 des 99 départements est de −3,5 % (−3,49 %), alors que le −6,2 % national est pondéré par la population. Ne pas comparer les deux dans la même phrase. (Une version précédente de cette note donnait −3,6 %, qui est le rapport des moyennes 2023 et 2009 : erreur corrigée.)
+2. Le groupe de plus de 50 % (5 départements) a une évolution moyenne de −5,0 % mais une médiane de −1,3 %. Le Doubs (−22 %) tire la moyenne : sans lui, la moyenne du groupe est de −0,64 %.
 3. H3 : la corrélation entre la part de TI et le niveau 2009 n'est pas significative (Spearman −0,09, p = 0,37). « Faiblement étayée » serait plus juste que « partiellement confirmée ».
-4. H1 : le Pearson 2021 est de −0,21 (R² = 4 %) et le groupe de plus de 50 % n'a que 5 départements. Formuler comme « tendance cohérente avec H1, association faible ».
+4. H1 : le Pearson 2021 est de −0,21 (R² = 4 %) et le groupe de plus de 50 % n'a que 5 départements. Selon ChatGPT, en moyenne pondérée par la population, le groupe de plus de 50 % a 502,77 kg/hab en 2023 contre 499,71 pour le groupe à 0 %, et sa médiane est plus élevée. Ce calcul est à recontrôler dans Excel. Formuler « tendance en moyenne simple, non confirmée en moyenne pondérée, association faible ».
 5. Les 58 zéros de l'onglet TI du prompt 2 se décomposent en 47 départements à 0 % et 11 lignes sans population (9 territoires, Guyane et Mayotte). Cela confirme que Mayotte n'a pas de population 2021 dans l'onglet TI, contrairement à ce que disait le résultat du prompt 2.
 6. Les graphiques g1 à g5 sont à retélécharger depuis Perplexity.
+7. Erreur de Perplexity (section 1, Prudence) : le niveau 2009 n'inclut pas Mayotte, absente en 2009. Il inclut seulement la Guyane. Le ratio national n'est pas affecté.
+8. Erreur de Perplexity (section 3, Constat) : « plus de la moitié des départements (47) » est faux, 47 sur 99 font 47,5 %. Écrire « près de la moitié ».
+9. Section 6 : la somme des tonnages par type n'est pas « exactement » égale au tonnage DMA 2019 (35 059 965,67 t contre 35 059 965,66 t). L'écart est négligeable.
