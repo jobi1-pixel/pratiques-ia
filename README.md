@@ -10,7 +10,7 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 
 | Dossier / fichier | Contenu | Outil |
 |---|---|---|
-| `livrables/` | **Dossier écrit final (.docx et .pdf) et diaporama final (.pptx, 16 diapos)** | Voir la déclaration d'usage de l'IA |
+| `livrables/` | **Dossier écrit final (.docx et .pdf, 23 pages) et diaporama final (.pptx, 16 diapos)** | ChatGPT + app Canva (mise en page du diaporama) ; voir la déclaration |
 | `infographie/` | Infographie Napkin AI (PDF + 5 visuels) | Napkin AI |
 | `Declaration-usage-IA.md` | Déclaration complète d'usage de l'IA | – |
 | `1-Cahier-des-charges-et-prompts-…` (.md/.docx) | Consigne, cours, données, 13 prompts CONTEXTE-V, check-list | Claude (préparation) |
@@ -29,6 +29,7 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 - **Perplexity** : problématique, description des données, analyse, recherche et tri des références, assemblage du dossier.
 - **Consensus** : recherche d'articles scientifiques.
 - **ChatGPT** : contre-vérification des calculs, audit des références, rédaction du dossier, diaporama (16 diapos).
+- **Canva (app dans ChatGPT)** : mise en page du diaporama final.
 - **Napkin AI** : infographie. **Datawrapper** : carte.
 - Chaque chiffre a été recalculé dans Excel et chaque référence ouverte à la main (voir Notion, page « Preuves de vérification »).
 

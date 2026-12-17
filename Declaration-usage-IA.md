@@ -8,7 +8,7 @@ Pour cette étude de cas sur la tarification incitative (TI) et les déchets mé
 
 **Consensus.** Il a complété la recherche de références académiques.
 
-**ChatGPT.** Il a contre-vérifié les calculs de Perplexity et audité la liste de références. Il a rédigé les brouillons des parties du dossier, le diaporama et le texte de l'infographie.
+**ChatGPT.** Il a contre-vérifié les calculs de Perplexity et audité la liste de références. Il a rédigé les brouillons des parties du dossier, le diaporama et le texte de l'infographie. Le diaporama final a ensuite été mis en page avec l'app Canva dans ChatGPT, à partir d'un prompt qui reprenait mot pour mot le texte de mes diapositives (prompt préparé par Claude). J'ai inséré moi-même les figures et corrigé les liens.
 
 **Napkin AI.** Il a généré les visuels de l'infographie à partir de ce texte.
 
