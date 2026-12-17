@@ -1,6 +1,6 @@
 # Déclaration d'usage de l'intelligence artificielle
 
-Pour cette étude de cas sur la tarification incitative (TI) et les déchets ménagers, j'ai utilisé cinq outils d'IA générative. Chacun avait un rôle précis, et chaque échange est tracé dans le journal de bord Notion.
+Pour cette étude de cas sur la tarification incitative (TI) et les déchets ménagers, j'ai utilisé cinq outils d'IA générative, les 16 et 17 décembre 2026. Chacun avait un rôle précis, et chaque échange est tracé dans le journal de bord Notion.
 
 **Claude (Anthropic).** Il a téléchargé les trois jeux de données data.gouv.fr et les a mis dans un classeur Excel, sans aucun calcul. Il a rédigé un cahier des charges contenant les prompts CONTEXTE-V que j'ai ensuite donnés aux autres IA, ainsi qu'un guide des outils gratuits. Il a aussi mis en ordre mon espace Notion et mon dépôt GitHub. Il n'a produit ni calcul, ni recherche de références, et il n'a pas conçu le diaporama. En fin de projet, il a relu le dossier, complété à ma demande les passages laissés en attente (parties 8.1 à 8.5 et tableau 6) et signalé trois formulations inexactes du diaporama, que j'ai corrigées moi-même. Il a aussi ouvert pour moi les deux synthèses ADEME (Gentric et al., 2023 ; bilan TI 2021) afin de confirmer les auteurs et l'année.
 
