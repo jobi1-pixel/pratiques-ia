@@ -1,13 +1,45 @@
 # Pratiques de l'IA : étude de cas « Déchets et tarification incitative »
 
-Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Diakité), L3 Gestion et Management Responsable, UVSQ, 2026-2027.
+Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Diakité), L3 Gestion et Management Responsable, UVSQ, 2026-2027. Travail individuel de Joseph Vernin.
 
-## Contenu
-- `1-Cahier-des-charges-et-prompts-etude-de-cas-dechets` (.md / .docx) : cahier des charges complet (consigne, cours, recueil), données, 13 prompts CONTEXTE-V et check-list finale.
-- `2-Outils-gratuits-etude-de-cas-dechets` (.md / .docx) : outils gratuits pour chaque étape, avec liens et mode d'emploi.
-- `donnees/` : jeux de données data.gouv.fr téléchargés le 16/12/2026 (CSV bruts) et un classeur Excel préparé, sans calcul.
+**Problématique.** La tarification incitative permet-elle vraiment de réduire la production de déchets ménagers ? Analyse des départements français à partir des données de l'ADEME (2009-2023).
+
+**Espace collaboratif Notion** (tâches, journal de bord IA, base Sources, preuves de vérification) : https://app.notion.com/p/438a98055c6981a9a1c4ddc331f57c82
+
+## Contenu du dépôt
+
+| Dossier / fichier | Contenu | Outil |
+|---|---|---|
+| `1-Cahier-des-charges-et-prompts-…` (.md/.docx) | Consigne, cours, données, 13 prompts CONTEXTE-V, check-list | Claude (préparation) |
+| `2-Outils-gratuits-…` (.md/.docx) | Outils gratuits par étape | Claude (préparation) |
+| `donnees/` | 3 jeux data.gouv.fr bruts (CSV, 16/12/2026) + classeur Excel préparé sans calcul | Claude (téléchargement) |
+| `resultats/prompt-2-perplexity.md`, `prompt-3-perplexity.md` | Description des données, analyse | Perplexity |
+| `resultats/prompt-4-chatgpt.md` | Contre-vérification des calculs | ChatGPT |
+| `resultats/prompt-5-6-recherche-et-verification.md` | Recherche documentaire et tri des références | Perplexity, Consensus, ChatGPT |
+| `resultats/verification-calculs-excel-et-references.md` | Recalcul Excel (moyennes pondérées) et état des références au 17/12 | Excel + vérification manuelle |
+| `resultats/tableau_joint_99_departements.csv`, `carte_datawrapper.csv` | Table jointe DMA × TI, données de la carte | Excel, Datawrapper |
+| `resultats/exports-ia/` | Exports bruts des conversations Perplexity (prompts 1-3, 5, 6, assemblage du dossier et du diaporama) | Perplexity |
+
+## Usage de l'IA (résumé)
+
+- **Claude** : préparation uniquement (téléchargement des données, cahier des charges et prompts, guide des outils, mise en ordre de Notion et de ce dépôt). Aucune analyse, rédaction, recherche bibliographique ni diapositive.
+- **Perplexity** : problématique, description des données, analyse, recherche et tri des références, assemblage du dossier.
+- **Consensus** : recherche d'articles scientifiques.
+- **ChatGPT** : contre-vérification des calculs, audit des références, rédaction du dossier, diaporama (16 diapos).
+- **Napkin AI** : infographie. **Datawrapper** : carte.
+- Chaque chiffre a été recalculé dans Excel et chaque référence ouverte à la main (voir Notion, page « Preuves de vérification »).
 
 ## Sources des données
+
 - ADEME, SINOE® – Chiffres-clés DMA (hors gravats) : https://www.data.gouv.fr/datasets/sinoe-r-chiffres-cles-dma-hors-gravats
 - Ecolab, Nombre d'habitants couverts par la tarification incitative : https://www.data.gouv.fr/datasets/nombre-dhabitants-couverts-par-la-tarification-incitative
 - ADEME, SINOE® – Tonnage DMA par type de déchet : https://www.data.gouv.fr/datasets/sinoe-r-tonnage-dma-par-type-de-dechet
+
+## Reste à faire (17/12)
+
+- [ ] Gentric et al. (2023) : ouvrir la synthèse ADEME et cocher dans Notion
+- [ ] Année du bilan ADEME TI (2023 ou 2024) à confirmer
+- [ ] Diaporama : diapos 2, 13 et 16 à corriger
+- [ ] Partie 8 : C4 avec mes mots
+- [ ] Déclaration IA : mentionner Claude
+- [ ] Publier la page Notion et tester le lien
