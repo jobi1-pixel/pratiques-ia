@@ -6,22 +6,31 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 
 **Espace collaboratif Notion** (tâches, journal de bord IA, base Sources, preuves de vérification) : https://dirt-file-a68.notion.site/tude-de-cas-d-chets-Pratiques-de-l-IA-438a98055c6981a9a1c4ddc331f57c82
 
-## Contenu du dépôt
+## Les 7 livrables
+
+| N° | Livrable | Où le trouver |
+|---|---|---|
+| 1 | Dossier écrit (23 pages, 10 parties) | [`livrables/Dossier_TI_dechets_Joseph_Vernin_final.pdf`](livrables/Dossier_TI_dechets_Joseph_Vernin_final.pdf) (+ .docx) |
+| 2 | Diaporama (16 diapositives) | [`livrables/Vernin_Joseph_Diaporama_TI_dechets_final.pptx`](livrables/Vernin_Joseph_Diaporama_TI_dechets_final.pptx) |
+| 3 | Liens des données data.gouv.fr | Section « Sources des données » ci-dessous ; fichiers bruts dans [`donnees/`](donnees/) |
+| 4 | Preuve de l'espace collaboratif | [Page Notion publiée](https://dirt-file-a68.notion.site/tude-de-cas-d-chets-Pratiques-de-l-IA-438a98055c6981a9a1c4ddc331f57c82) et ce dépôt GitHub |
+| 5 | Références bibliographiques (12, dont 10 DOI) | Partie 10 du dossier et diapo 14 |
+| 6 | Infographie Napkin AI (5 visuels) | [`infographie/`](infographie/) |
+| 7 | Déclaration d'usage de l'IA | [`Declaration-usage-IA.md`](Declaration-usage-IA.md) (aussi en annexe du dossier et en diapo 16) |
+
+## Organisation du dépôt
 
 | Dossier / fichier | Contenu | Outil |
 |---|---|---|
-| `livrables/` | **Dossier écrit final (.docx et .pdf, 23 pages) et diaporama final (.pptx, 16 diapos)** | ChatGPT + app Canva (mise en page du diaporama) ; voir la déclaration |
-| `infographie/` | Infographie Napkin AI (PDF + 5 visuels) | Napkin AI |
+| `livrables/` | Dossier final (.docx, .pdf) et diaporama final (.pptx) | Voir la déclaration |
+| `infographie/` | Infographie Napkin AI (PDF + 5 visuels PNG) | Napkin AI |
 | `Declaration-usage-IA.md` | Déclaration complète d'usage de l'IA | – |
-| `1-Cahier-des-charges-et-prompts-…` (.md/.docx) | Consigne, cours, données, 13 prompts CONTEXTE-V, check-list | Claude (préparation) |
-| `2-Outils-gratuits-…` (.md/.docx) | Outils gratuits par étape | Claude (préparation) |
-| `donnees/` | 3 jeux data.gouv.fr bruts (CSV, 16/12/2026) + classeur Excel préparé sans calcul | Claude (téléchargement) |
-| `resultats/prompt-2-perplexity.md`, `prompt-3-perplexity.md` | Description des données, analyse | Perplexity |
-| `resultats/prompt-4-chatgpt.md` | Contre-vérification des calculs | ChatGPT |
-| `resultats/prompt-5-6-recherche-et-verification.md` | Recherche documentaire et tri des références | Perplexity, Consensus, ChatGPT |
-| `resultats/verification-calculs-excel-et-references.md` | Recalcul Excel (moyennes pondérées) et état des références au 17/12 | Excel + vérification manuelle |
-| `resultats/tableau_joint_99_departements.csv`, `carte_datawrapper.csv` | Table jointe DMA × TI, données de la carte | Excel, Datawrapper |
-| `resultats/exports-ia/` | Exports bruts des conversations Perplexity (prompts 1-3, 5, 6, assemblage du dossier et du diaporama) | Perplexity |
+| `donnees/` | 3 jeux data.gouv.fr bruts (CSV, téléchargés le 16/12/2026) + classeur Excel préparé sans calcul | Claude (téléchargement) |
+| `resultats/` | Résultats intermédiaires : analyse, contre-vérification, recherche et vérification des références, table jointe des 99 départements, données de la carte | Perplexity, ChatGPT, Consensus, Excel, Datawrapper |
+| `resultats/exports-ia/` | Exports bruts des conversations Perplexity (traçabilité des prompts) | Perplexity |
+| `preparation/` | Cahier des charges avec les prompts CONTEXTE-V, guide des outils gratuits | Claude (préparation) |
+
+`infographie/` et `Declaration-usage-IA.md` restent à la racine car les diapos 15 et 16 renvoient vers ces adresses.
 
 ## Usage de l'IA (résumé)
 
