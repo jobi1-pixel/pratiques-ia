@@ -10,6 +10,9 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 
 | Dossier / fichier | Contenu | Outil |
 |---|---|---|
+| `livrables/` | **Dossier écrit final (.docx et .pdf) et diaporama final (.pptx, 16 diapos)** | Voir la déclaration d'usage de l'IA |
+| `infographie/` | Infographie Napkin AI (PDF + 5 visuels) | Napkin AI |
+| `Declaration-usage-IA.md` | Déclaration complète d'usage de l'IA | – |
 | `1-Cahier-des-charges-et-prompts-…` (.md/.docx) | Consigne, cours, données, 13 prompts CONTEXTE-V, check-list | Claude (préparation) |
 | `2-Outils-gratuits-…` (.md/.docx) | Outils gratuits par étape | Claude (préparation) |
 | `donnees/` | 3 jeux data.gouv.fr bruts (CSV, 16/12/2026) + classeur Excel préparé sans calcul | Claude (téléchargement) |
@@ -22,7 +25,7 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 
 ## Usage de l'IA (résumé)
 
-- **Claude** : préparation uniquement (téléchargement des données, cahier des charges et prompts, guide des outils, mise en ordre de Notion et de ce dépôt). Aucune analyse, rédaction, recherche bibliographique ni diapositive.
+- **Claude** : préparation (téléchargement des données, cahier des charges et prompts, guide des outils, mise en ordre de Notion et de ce dépôt), puis en fin de projet relecture du dossier, compléments des parties 8.1-8.5 et du tableau 6, vérification des 2 synthèses ADEME. Aucune diapositive (voir `Declaration-usage-IA.md`).
 - **Perplexity** : problématique, description des données, analyse, recherche et tri des références, assemblage du dossier.
 - **Consensus** : recherche d'articles scientifiques.
 - **ChatGPT** : contre-vérification des calculs, audit des références, rédaction du dossier, diaporama (16 diapos).
@@ -35,11 +38,9 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 - Ecolab, Nombre d'habitants couverts par la tarification incitative : https://www.data.gouv.fr/datasets/nombre-dhabitants-couverts-par-la-tarification-incitative
 - ADEME, SINOE® – Tonnage DMA par type de déchet : https://www.data.gouv.fr/datasets/sinoe-r-tonnage-dma-par-type-de-dechet
 
-## Reste à faire (17/12)
+## État au 17/12 (jour de l'oral)
 
-- [ ] Gentric et al. (2023) : ouvrir la synthèse ADEME et cocher dans Notion
-- [ ] Année du bilan ADEME TI (2023 ou 2024) à confirmer
-- [ ] Diaporama : diapos 2, 13 et 16 à corriger
-- [ ] Partie 8 : C4 avec mes mots
-- [ ] Déclaration IA : mentionner Claude
-- [ ] Publier la page Notion et tester le lien
+- [x] Gentric et al. (2023) vérifiée, bilan ADEME daté de 2023
+- [x] Diaporama corrigé (diapos 2, 13, 14 et 16) : `livrables/`
+- [x] Déclaration IA à jour (mentionne Claude)
+- [x] Page Notion publiée, dépôt public
