@@ -37,5 +37,5 @@ Les résultats sont descriptifs. Ils ne démontrent aucun effet causal de la tar
 
 ## Traçabilité
 
-- Journal de bord, tâches et sources : Notion, [lien publié].
+- Journal de bord, tâches et sources : Notion, https://dirt-file-a68.notion.site/tude-de-cas-d-chets-Pratiques-de-l-IA-438a98055c6981a9a1c4ddc331f57c82.
 - Données, prompts et résultats bruts : GitHub, jobi1-pixel/pratiques-ia.

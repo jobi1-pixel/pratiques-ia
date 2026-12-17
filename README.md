@@ -4,7 +4,7 @@ Contrôle final du cours *Pratiques de l'intelligence artificielle* (Dr I. K. Di
 
 **Problématique.** La tarification incitative permet-elle vraiment de réduire la production de déchets ménagers ? Analyse des départements français à partir des données de l'ADEME (2009-2023).
 
-**Espace collaboratif Notion** (tâches, journal de bord IA, base Sources, preuves de vérification) : https://app.notion.com/p/438a98055c6981a9a1c4ddc331f57c82
+**Espace collaboratif Notion** (tâches, journal de bord IA, base Sources, preuves de vérification) : https://dirt-file-a68.notion.site/tude-de-cas-d-chets-Pratiques-de-l-IA-438a98055c6981a9a1c4ddc331f57c82
 
 ## Contenu du dépôt
 
